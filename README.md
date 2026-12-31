@@ -7,9 +7,21 @@ without a network.
 
 ## Get the ISO
 
-This repository holds the source. The finished ISO is about 800 MB, more than GitHub allows
-for a file in a repository, so build it with the steps under "Build". It is for amd64 and
-needs a DVD or USB stick; it does not fit on a 700 MB CD.
+Download the ISO and its `.sha256` file from the
+[latest release](https://github.com/richardjenniss/Debian_Server_Trixie_Kernel7.3_CIS_L1/releases/latest),
+or build it yourself with the steps under "Build". Check the download before you use it. The
+result must match the `.sha256` file.
+
+Windows (Command Prompt):
+
+    certutil -hashfile debian-13.8.0-amd64-cis-l1-server-backports-kernel.iso SHA256
+
+Linux:
+
+    sha256sum -c debian-13.8.0-amd64-cis-l1-server-backports-kernel.iso.sha256
+
+The ISO is for amd64 and about 800 MB, so it needs a DVD or USB stick; it does not fit on a
+700 MB CD.
 
 ## Install
 
